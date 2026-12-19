@@ -16,7 +16,8 @@ layout: home
 
 ## ¿Y si aquello que damos por cierto mereciera ser investigado?
 
-No toda explicación es convincente. No toda sospecha carece de fundamento. Y no toda verdad es evidente. {: .prompt-info }
+No toda explicación es convincente. No toda sospecha carece de fundamento. Y no toda verdad es evidente. 
+{: .prompt-info }
 
 Conspiralogía es un espacio independiente de investigación, pensamiento crítico y debate. Exploramos fenómenos históricos, sociales y culturales; examinamos ideas, creencias, estructuras de poder, símbolos y acontecimientos que merecen una mirada más profunda.
 

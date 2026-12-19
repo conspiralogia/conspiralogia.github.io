@@ -2,6 +2,7 @@
 layout: home
 # Index page
 ---
+
 <div class="text-center my-4">
   <img
     src="/assets/img/portada-conspiralogia.png"
@@ -10,7 +11,6 @@ layout: home
   >
 </div>
 
-## layout: home
 
 # Cuestionar. Investigar. Comprender.
 

@@ -2,8 +2,13 @@
 layout: home
 # Index page
 ---
-
-![Investigación y pensamiento crítico](/assets/img/portada-conspiralogia.png)
+<div class="text-center my-4">
+  <img
+    src="/assets/img/portada-conspiralogia.png"
+    alt="Conspiralogía: investigación y pensamiento crítico"
+    style="width: 360px; max-width: 100%; height: auto; object-fit: contain;"
+  >
+</div>
 
 ## layout: home
 

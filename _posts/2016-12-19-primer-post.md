@@ -1,9 +1,10 @@
 ---
 title: Primer post
 date: 2026-12-19
-categories: [PRIMERA] [SEGUNDA]
+categories: [Primer, Secuencia] [SEGUNDA, Secuencia] [Tercera]
 tags: [primer]
 ---
+
 # Título
 
 ## Segundo Título

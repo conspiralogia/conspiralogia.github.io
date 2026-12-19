@@ -1,10 +1,9 @@
 ---
 layout: home
 # Index page
-image:
-  path: /assets/img/portada-conspiralogia.png
-  alt: Ilustración editorial de Conspiralogía sobre investigación y pensamiento crítico.
 ---
+
+![Investigación y pensamiento crítico](/assets/img/portada-conspiralogia.png)
 
 ## layout: home
 

@@ -2,6 +2,7 @@
 title: Primer post
 categories: [Primer, Secuencia]
 tags: [primer]
+pin: true
 ---
 
 

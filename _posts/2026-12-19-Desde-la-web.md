@@ -1,8 +1,7 @@
 ---
 title: Desde la web
-categories: [Podcast] [Video]
-tags: [artículo]
-id: 001
+categories: [Primer, Secuencia]
+tags: [second]
 ---
 
 # Primer título identado
